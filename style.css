@@ -1,0 +1,26 @@
+body {
+    background-color: #e6a5e6;
+}
+header{
+    background-color: #f2c2f2;
+}
+
+footer{
+    background-color: #aa7eaa;
+}
+img{
+    width: 200px;
+    height: 300;
+}
+#container1 {
+    background-color: #e5b7ed;
+    text-align: center;
+}
+#container2 {
+    background-color: #98dbdb;
+    text-align: center;
+}
+#container3 {
+    background-color: #98dbdb;
+    text-align: center;
+}
